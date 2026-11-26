@@ -1,0 +1,79 @@
+---
+title: "pollinators"
+---
+
+```{r}
+library(tidyverse)
+library(gt)
+set.seed(42)
+
+insect_counts <- read_csv("data/insect_counts.csv")
+flower_counts <- read_csv("data/flower_counts.csv")
+site_metadata <- read_csv("data/site_metadata.csv")
+
+site_count <- nrow(site_metadata)
+print(site_count)
+
+total_n_observed <- insect_counts |>
+  pull(n_observed) |>
+  sum() 
+print(total_n_observed)
+
+insect_totals <- insect_counts |>
+  group_by(species) |>
+  summarise(n_obs = sum(n_observed))
+
+insect_totals <- insect_totals |>
+  arrange(desc(n_obs))
+print(insect_totals)
+```
+
+
+```{r}
+ht_counts <- insect_counts |>
+  filter(species == "Halictus tumulorum")
+gt(head(ht_counts))
+
+ht_df <- ht_counts |>
+  mutate(detected = n_observed > 0)
+ht_df <- ht_df |>
+  inner_join(site_metadata)
+gt(head(ht_df))
+
+write.csv("data/ht_df.csv")
+
+ht_temp_df <- ht_df |>
+  select(x1km_square, detected, min_temp_coldest_month) 
+gt(head(ht_temp_df))
+
+ht_temp_summ <- ht_temp_df |>
+  group_by(detected) |>
+  summarise(
+    mean = mean(min_temp_coldest_month),
+    sd = sd(min_temp_coldest_month),
+    count = n()
+  )
+
+# Separate present and absent sites
+present <- ht_temp_summ |>
+  filter(detected == TRUE)
+
+absent <- ht_temp_summ |>
+  filter(detected == FALSE)
+
+gt(ht_temp_summ)
+gt(present)
+gt(absent)
+
+ggplot(
+  ht_df,
+  aes(x = detected, y = min_temp_coldest_month, fill = detected)
+) +
+  geom_boxplot() +
+  ggtitle("Minimum Temperature with and without H. tumulorum - Observed") +
+  xlab("Presence of H. tumulorum") +
+  ylab("Minimum temperature")
+
+```
+
+

@@ -144,18 +144,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 [1] "ciyde"</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(cowsay)</span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>species <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"alligator"</span>, <span class="st">"ant"</span>, <span class="st">"anxiouscat"</span>, <span class="st">"bat"</span>, <span class="st">"bat2"</span>, <span class="st">"beavis"</span>, <span class="st">"behindcat"</span>,</span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="st">"bigcat"</span>, <span class="st">"blowfish"</span>, <span class="st">"buffalo"</span>, <span class="st">"cat"</span>, <span class="st">"chicken"</span>, <span class="st">"chuck"</span>, <span class="st">"clippy"</span>, <span class="st">"cow_borg"</span>, <span class="st">"cow_dead"</span>,</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>species <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"alligator"</span>, <span class="st">"anxiouscat"</span>, <span class="st">"bat2"</span>, <span class="st">"behindcat"</span>,</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="st">"bigcat"</span>, <span class="st">"blowfish"</span>, <span class="st">"buffalo"</span>, <span class="st">"cat"</span>, <span class="st">"chicken"</span>, <span class="st">"cow_borg"</span>, <span class="st">"cow_dead"</span>,</span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">"cow_greedy"</span>, <span class="st">"cow_sleepy"</span>, <span class="st">"cow_tired"</span>, <span class="st">"cow_wired"</span>, <span class="st">"cow_young"</span>, <span class="st">"cow"</span>, <span class="st">"daemon"</span>, <span class="st">"dragon"</span>,</span>
 <span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>  <span class="st">"duck"</span>, <span class="st">"duckling"</span>, <span class="st">"egret"</span>, <span class="st">"endlesshorse"</span>, <span class="st">"facecat"</span>, <span class="st">"fish"</span>, <span class="st">"frog"</span>, <span class="st">"ghost"</span>, <span class="st">"goldfish"</span>,</span>
-<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">"grumpycat"</span>, <span class="st">"hypnotoad"</span>, <span class="st">"longcat"</span>, <span class="st">"longtailcat"</span>, <span class="st">"monkey"</span>, <span class="st">"mushroom"</span>, <span class="st">"owl"</span>, <span class="st">"pig"</span>, <span class="st">"poop"</span>,</span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>  <span class="st">"pumpkin"</span>, <span class="st">"rabbit"</span>, <span class="st">"shark"</span>, <span class="st">"shortcat"</span>, <span class="st">"signbunny"</span>, <span class="st">"smallcat"</span>, <span class="st">"snowman"</span>, <span class="st">"spider"</span>,</span>
-<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>  <span class="st">"squirrel"</span>, <span class="st">"squirrel2"</span>, <span class="st">"stegosaurus"</span>, <span class="st">"stretchycat"</span>, <span class="st">"trilobite"</span>, <span class="st">"turkey"</span>, <span class="st">"whale"</span>, <span class="st">"wolf"</span>,</span>
-<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>  <span class="st">"yoda"</span>, <span class="st">"rms"</span>)</span>
-<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (spp <span class="cf">in</span> species) {</span>
-<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">say</span>(<span class="fu">paste</span>(<span class="st">"I am a"</span>, spp), <span class="at">by =</span> spp)</span>
-<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">"grumpycat"</span>, <span class="st">"hypnotoad"</span>, <span class="st">"longcat"</span>, <span class="st">"longtailcat"</span>, <span class="st">"monkey"</span>, <span class="st">"mushroom"</span>, <span class="st">"owl"</span>, <span class="st">"rabbit"</span>, <span class="st">"shark"</span>, <span class="st">"shortcat"</span>, <span class="st">"signbunny"</span>, <span class="st">"smallcat"</span>, <span class="st">"snowman"</span>, <span class="st">"spider"</span>,</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>  <span class="st">"squirrel"</span>, <span class="st">"squirrel2"</span>, <span class="st">"stegosaurus"</span>, <span class="st">"stretchycat"</span>, <span class="st">"turkey"</span>, <span class="st">"whale"</span>, <span class="st">"wolf"</span>,</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>  <span class="st">"yoda"</span>)</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (spp <span class="cf">in</span> species) {</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">say</span>(<span class="fu">paste</span>(<span class="st">"I am a"</span>, spp), <span class="at">by =</span> spp)</span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>
  __________________ 
@@ -173,17 +172,6 @@ V: V 'vv-'   '_   '.       .'  _..' '.'.
 snd                          (((-'\ .' /
                            _____..'  .'
                           '-._____.-'
- ____________ 
-&lt; I am a ant &gt;
- ------------ 
-    \
-     \
-
-       '\__
-      (o )     ___
-      &lt;&gt;(_)(_)(___)
-        &lt; &lt; &gt; &gt;
-        ' ' ` `  [nosig]
  ___________________ 
 &lt; I am a anxiouscat &gt;
  ------------------- 
@@ -199,22 +187,6 @@ snd                          (((-'\ .' /
        \\   ,(     / /
         ) ) /-‛\  ,_.‛
   jgs  (,(,/ ((,,/
- ____________ 
-&lt; I am a bat &gt;
- ------------ 
-               \
-                \
-
-        __.--'\     \.__./     /'--.__
-    _.-'       '.__.'    '.__.'       '-._
-  .'                                      '.
- /                                          \
-|                                            |
-|                                            |
- \         .---.              .---.         /
-  '._    .'     '.''.    .''.'     '.    _.'
-     '-./            \  /           \.-'
-                      ''mrf
  _____________ 
 &lt; I am a bat2 &gt;
  ------------- 
@@ -236,30 +208,6 @@ _____________________                              _____________________
                                  \    / :F_P:
                                   \  /
                                    \/
- _______________ 
-&lt; I am a beavis &gt;
- --------------- 
-      \
-       \
-
-         __------~~-,
-      ,'            ,
-     /               \
-    /                :
-   |                  '
-   |                  |
-   |                  |
-    |   _--           |
-    _| =-.     .-.   ||
-    o|/o/       _.   |
-    /  ~          \ |
-  (____\@)  ___~    |
-     |_===~~~.`    |
-  _______.--~     |
-  \________       |
-           \      |
-         __/-___-- -__
-        /            _ \
  __________________ 
 &lt; I am a behindcat &gt;
  ------------------ 
@@ -375,56 +323,6 @@ __J  _   _.     &gt;-'  )._.   |-'
             `;-..'
             _| _|
             /` /` [nosig]
- ______________ 
-&lt; I am a chuck &gt;
- -------------- 
-                   \
-                    \
-
-                      @@@@@@@@@@@@@@
-                   @@@@@@@@@@@@@@@@@@@@@@
-                  @@@@@@@@@@@@@@@@@@@@@@@@@
-                  @@@@@@@@@@@@@@@@@@@@@@@@@@
-                  @@@@@@@@@@@@@@@@@@@@@@@@@@
-                 @@@@@@@@@@@@@@@@@@@@@@@@@@@
-                 @@@@@@@@@@@@@@@@@@@@@@@@@@@@
-                @@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-                @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-               @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
- @             @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-  @@           @@@@@@@@@@@@@@@@@@     @@@@@@@@@@@@@@@@@@@@@
-    @@@@@@@@@@@@@@@@    @@ @@@@         @@  @@@@@@@@@@@@@@@
-       @@@@@@@@@@@@@      @@@@          @@@@@@@@@@@@@@@@@@@
-          @@@@@@ @@@@@    @@@   @       @@@@@@@@@@ @@@@@@@
-              @@     @ @                @@ @@@@@@@@   @@@
-                                              @@@@@@@  @
-                @     @@                   @ @@@@@@@@@
-                             @               @@@@@@@@ @@
-                     @@@@@@@@@@          @  @@@@@
-                  @@@@@@@@@@ @@           @@@@@  @
-                 @@@@        @@ @          @@@  @
-                  @@@           @          @@@
-                   @@@@@@@   @@ @          @@@@@
-                    @@@@@@@@@@            @@@@
-                     @@@@@@ @     @     @@@@@@@@
-                  @@ @ @@@@@@@@@ @@@@@@@@@@@@@@@@@
-                @@@  @@@@@   @@@@@@@@@@@@@@@@@@@@@
-      @@@@@@  @@@@@   @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@    @@@@  @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ [nosig]
- _______________ 
-&lt; I am a clippy &gt;
- --------------- 
- \
-  \
-
-    _
-   / \
-   | |
-   @ @
-  || ||
-  || ||
-  |\_/|
-  \___/ GB
  _________________ 
 &lt; I am a cow_borg &gt;
  ----------------- 
@@ -796,44 +694,6 @@ __J  _   _.     &gt;-'  )._.   |-'
        |    \ \
         \___/_/       [ab]
           | |
- ____________ 
-&lt; I am a pig &gt;
- ------------ 
-     \
-      \
-
-       _//| .-~~~-.
-     _/oo  }       }-@
-    ('')_  }       |
-     `--'| { }--{  }
-          //_/  /_/ [nosig]
- _____________ 
-&lt; I am a poop &gt;
- ------------- 
-     \
-      \
-
-     (   )
-  (   ) (
-   ) _   )
-    ( \_
-  _(_\ \)__
- (____\ ___)) [nosig]
- ________________ 
-&lt; I am a pumpkin &gt;
- ---------------- 
-               \
-                \
-
-                  ___
-               ___)__|_
-          .-*'          '*-,
-         /      /|   |\     \
-        ;      /_|   |_\     ;
-        ;   |\           /|  ;
-        ;   | ''--...--'' |  ;
-         \  ''---.....--''  /
-          ''*-.,_______,.-*'  [nosig]
  _______________ 
 &lt; I am a rabbit &gt;
  --------------- 
@@ -994,21 +854,6 @@ __J  _   _.     &gt;-'  )._.   |-'
 Jill                    `;;‛             ;   ; ;
                   ._.--‛‛     ._,,, _..‛  .;.‛
                   (,_....----‛‛‛     (,..--‛‛
- __________________ 
-&lt; I am a trilobite &gt;
- ------------------ 
-       \
-        \
-
-          _____
-       .'` ,-. `'.
-      /   ([ ])   \
-     /.-""`(`)`""-.\
-      &lt;'```(.)```'&gt;
-      &lt;'```(.)```'&gt;
-       &lt;'``(.)``'&gt;
-   sk   &lt;``\_/``&gt;
-         `'---'`
  _______________ 
 &lt; I am a turkey &gt;
  --------------- 
@@ -1097,29 +942,7 @@ Jill                    `;;‛             ;   ; ;
         \ / .-"   /.     .'.' ;_:'    ;
   :-""-.`./-.'     /    `.___.'
                \ `t  ._  /  bug
-                "-.t-._:'
- ____________ 
-&lt; I am a rms &gt;
- ------------ 
-                  \
-                   \
-
-                    @@@@@@ @
-                  @@@@     @@
-                 @@@@ =   =  @@ 
-                @@@ @ _   _   @@ 
-                 @@@ @(0)|(0)  @@ 
-                @@@@   ~ | ~   @@
-                @@@ @  (o1o)    @@
-               @@@    #######    @
-               @@@   ##{+++}##   @@
-              @@@@@ ## ##### ## @@@@
-              @@@@@#############@@@@
-             @@@@@@@###########@@@@@@
-            @@@@@@@#############@@@@@
-            @@@@@@@### ## ### ###@@@@
-             @ @  @              @  @
-               @                    @</code></pre>
+                "-.t-._:'</code></pre>
 </div>
 </div>
 
