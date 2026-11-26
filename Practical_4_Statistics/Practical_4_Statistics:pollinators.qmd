@@ -110,3 +110,18 @@ anova_ht <- anova(lm_ht)
 print(anova_ht)
 ```
 
+```{r}
+lm_mass_domfam <- lm(mean_insect_mass ~ dominant_family + broad_habitat, data=site_metadata)
+summary(lm_mass_domfam)
+
+anova_mass_domfam <- anova(lm_mass_domfam)
+print(anova_mass_domfam)
+```
+
+```{r}
+mass_fam_flower_lm <- lm(mean_insect_mass ~ dominant_family*dominant_flower_order, data = site_metadata)
+summary(mass_fam_flower_lm)
+mass_fam_flower_anova <- anova(mass_fam_flower_lm)
+print(mass_fam_flower_anova)
+```
+
