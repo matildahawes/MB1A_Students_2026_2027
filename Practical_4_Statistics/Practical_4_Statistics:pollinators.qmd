@@ -124,4 +124,53 @@ summary(mass_fam_flower_lm)
 mass_fam_flower_anova <- anova(mass_fam_flower_lm)
 print(mass_fam_flower_anova)
 ```
+```{r}
+ggplot(
+  site_metadata,
+  aes(
+    x = annual_mean_temp,
+    y = annual_total_prec
+  )
+) +
+  geom_point() +
+  geom_smooth(method = "lm") +
+  ggtitle("Annual mean temperature vs annual total precipitation - Observed") +
+  xlab("Annual mean temperature (°C)") +
+  ylab("Annual total precipitation (mm)") +
+  theme_minimal()
+
+
+
+```
+```{r}
+metadata_lm <- lm(annual_total_prec ~ annual_mean_temp, data = site_metadata)
+summary(metadata_lm)
+
+site_metadata_cent <- site_metadata |>
+  mutate(
+    annual_mean_temp_cent = annual_mean_temp - mean(annual_mean_temp),
+    elevation_cent = elevation - mean(elevation)
+  )
+
+site_metadata_cent_long <- site_metadata_cent |>
+  select(annual_mean_temp_cent, annual_mean_temp, elevation_cent, elevation)|>
+  pivot_longer(
+    cols = everything(),
+    names_to = "variable",
+    values_to = "values"
+  )
+ggplot(
+  site_metadata_cent_long,
+  aes(x = value)
+) +
+  geom_histogram(bins = 20) +
+  facet_wrap(~variable, scales = "free_x") +
+  ggtitle("Annual Mean Temperature and Elevation -\bBefore and After Centering") +
+  xlab("Measurement") +
+  ylab("Number of sites") 
+
+
+
+  
+```
 
