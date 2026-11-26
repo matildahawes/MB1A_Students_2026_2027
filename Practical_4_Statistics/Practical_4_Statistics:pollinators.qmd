@@ -76,4 +76,37 @@ ggplot(
 
 ```
 
+```{r}
+mean_temp_test <- t.test(min_temp_coldest_month ~ detected,
+  data = ht_temp_df,
+  var.equal = TRUE
+)  
+print(mean_temp_test)
+```
+
+```{r}
+```
+
+
+```{r}
+library(gt)
+library(tidyverse)
+gt(ht_temp_summ |> select(detected, mean))
+diff <- pull(present, mean) - pull(absent,mean)
+print(diff)
+#This difference in means represents the slope of the linear model
+
+lm_ht <- lm(min_temp_coldest_month ~ detected,
+  data = ht_temp_df)
+print(lm_ht)
+summ_lm_ht <- summary(lm_ht)
+print(summ_lm_ht)
+int <- confint(lm_ht)   
+print(int)
+            
+```
+```{r}
+anova_ht <- anova(lm_ht)
+print(anova_ht)
+```
 
